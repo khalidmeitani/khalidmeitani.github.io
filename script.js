@@ -178,7 +178,7 @@ const applyTheme = (theme, persist = false) => {
       isDark ? "Switch to light mode" : "Switch to dark mode",
     );
   }
-  themeColor?.setAttribute("content", isDark ? "#0d1511" : "#f4f7f3");
+  themeColor?.setAttribute("content", isDark ? "#101613" : "#f7f8f5");
 
   if (persist) {
     try {
