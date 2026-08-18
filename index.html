@@ -20,10 +20,10 @@
     <meta property="og:url" content="https://khalidmeitani.github.io/" />
     <meta
       property="og:image"
-      content="https://khalidmeitani.github.io/assets/images/khalid-meitani-soft-robotics-og.png"
+      content="https://khalidmeitani.github.io/assets/images/khalid-meitani-soft-robotics-og-v2.png"
     />
-    <meta property="og:image:width" content="1731" />
-    <meta property="og:image:height" content="909" />
+    <meta property="og:image:width" content="1727" />
+    <meta property="og:image:height" content="911" />
     <meta property="og:image:alt" content="Khalid Meitani — M.S. student and soft robotics researcher" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Khalid Meitani | Soft Robotics Research" />
@@ -33,9 +33,9 @@
     />
     <meta
       name="twitter:image"
-      content="https://khalidmeitani.github.io/assets/images/khalid-meitani-soft-robotics-og.png"
+      content="https://khalidmeitani.github.io/assets/images/khalid-meitani-soft-robotics-og-v2.png"
     />
-    <meta id="theme-color" name="theme-color" content="#f7f8f5" />
+    <meta id="theme-color" name="theme-color" content="#f4f7f3" />
     <link rel="canonical" href="https://khalidmeitani.github.io/" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <script>
@@ -56,7 +56,7 @@
         }
       })();
     </script>
-    <link rel="stylesheet" href="styles.css?v=20260803-18" />
+    <link rel="stylesheet" href="styles.css?v=20260818-1" />
     <title>Khalid Meitani | M.S. Student &amp; Soft Robotics Researcher</title>
 
     <script type="application/ld+json">
@@ -87,6 +87,14 @@
     </script>
   </head>
   <body>
+    <!--
+      THESIS: Research artifacts lead. The page refuses the generic academic CV layout.
+      OWN-WORLD: Forest neutrals, one electric green accent, editorial research type, and tactile prototype imagery.
+      STORY: Understand the material-to-motion practice, inspect the strongest projects, then reach publications or contact.
+      FIRST VIEWPORT: Research identity and thesis at left, real prototype evidence at right, with actions visible immediately.
+      FORM: Targeted evolution of the existing research portfolio, preserving content, anchors, languages, and interactions.
+      FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+    -->
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header">
@@ -198,7 +206,6 @@
                 />
                 <div class="hero-identity-copy">
                   <p class="hero-role">
-                    <span class="signal-dot" aria-hidden="true"></span>
                     M.S. Student · Soft Robotics Researcher
                   </p>
                   <h1>Khalid Meitani</h1>
@@ -215,10 +222,7 @@
               </nav>
             </div>
 
-            <p class="hero-overline">
-              From material to motion
-            </p>
-            <h2 aria-label="I research 3D-printed soft robots.">
+            <h2>
               <span>I research</span>
               <span class="hero-title-accent">3D-printed soft robots.</span>
             </h2>
@@ -236,7 +240,7 @@
             </div>
           </div>
 
-          <div class="hero-lab-visual" aria-label="Selected research prototypes">
+          <div class="hero-lab-visual" role="group" aria-label="Selected research prototypes">
             <a
               class="hero-visual-card hero-visual-primary"
               href="#project-low-hardness-tpu"
@@ -268,10 +272,10 @@
                 alt="Stiffness-tuned soft crawling robot shown during rotational locomotion"
                 decoding="async"
               />
-              <div class="hero-visual-caption">
+              <span class="hero-visual-caption">
                 <span>02 · Locomotion</span>
                 <strong>Stiffness-Tuned Crawler</strong>
-              </div>
+              </span>
             </button>
 
             <a
@@ -296,7 +300,6 @@
 
       <section id="about" class="section shell about-grid reveal">
         <div>
-          <p class="section-number">01</p>
           <h2>About</h2>
           <figure class="about-portrait">
             <img
@@ -345,7 +348,6 @@
         <div class="shell">
           <div class="section-heading research-heading reveal">
             <div>
-              <p class="section-number">02 / Research system</p>
               <h2>From printable matter<br />to capable machines.</h2>
             </div>
             <p>A design loop that moves from material behavior to adaptable robotic function.</p>
@@ -413,7 +415,7 @@
             </article>
           </div>
 
-          <div class="research-loop reveal" aria-label="Material to intelligence research loop">
+          <div class="research-loop reveal" role="group" aria-label="Material to intelligence research loop">
             <span>Material</span>
             <i aria-hidden="true"></i>
             <span>Structure</span>
@@ -453,7 +455,6 @@
 
         <div class="section-heading reveal">
           <div>
-            <p class="section-number">03 / Selected work</p>
             <h2>Selected projects</h2>
           </div>
           <p>Three research stories showing how material decisions become measurable robotic performance.</p>
@@ -470,11 +471,6 @@
                 loading="lazy"
                 decoding="async"
               />
-              <span class="project-media-label" aria-hidden="true">
-                <small>Research plate</small>
-                <strong>01 · Material system</strong>
-              </span>
-              <span class="project-index" aria-hidden="true">01</span>
             </a>
             <div class="project-story-content">
               <p class="project-kicker">Materials · Fabrication · FEA</p>
@@ -531,11 +527,6 @@
                 loading="lazy"
                 decoding="async"
               />
-              <span class="project-media-label" aria-hidden="true">
-                <small>Research plate</small>
-                <strong>02 · Locomotion</strong>
-              </span>
-              <span class="project-index" aria-hidden="true">02</span>
             </button>
             <div class="project-story-content">
               <p class="project-kicker">Locomotion · Foamed TPU</p>
@@ -602,11 +593,6 @@
                 loading="lazy"
                 decoding="async"
               />
-              <span class="project-media-label" aria-hidden="true">
-                <small>Research plate</small>
-                <strong>03 · Wearable</strong>
-              </span>
-              <span class="project-index" aria-hidden="true">03</span>
             </a>
             <div class="project-story-content">
               <p class="project-kicker">Wearable robotics · Rehabilitation</p>
@@ -653,7 +639,6 @@
       <section id="publications" class="section shell">
         <div class="section-heading reveal">
           <div>
-            <p class="section-number">04</p>
             <h2>Publications &amp; presentations</h2>
           </div>
             <a class="text-link" href="https://scholar.google.com/citations?user=WZrhY3cAAAAJ&amp;hl=en&amp;oi=ao">
@@ -2010,7 +1995,6 @@
       </section>
 
       <section id="contact" class="section contact-section shell reveal">
-        <p class="section-number">05</p>
         <p class="contact-kicker">Have a question or an idea?</p>
         <h2>Let’s talk about research.</h2>
         <p>
