@@ -446,7 +446,6 @@ Object.assign(window.siteTranslations.ja.text, {
   "Maximum speed increase": "最高速度の向上",
   "Energy per distance": "単位距離当たりのエネルギー",
   "Wrist-mounted tendon drives": "手首搭載の腱駆動部",
-  "02 / Research system": "02 / 研究システム",
   "From printable matter": "印刷可能な材料から",
   "to capable machines.": "高機能な機械へ。",
   "A design loop that moves from material behavior to adaptable robotic function.":
@@ -473,7 +472,7 @@ Object.assign(window.siteTranslations.ja.text, {
   "Adaptive behavior": "適応的な挙動",
   "A continuous design loop for capable soft machines.":
     "高機能なソフトマシンのための継続的な設計ループ。",
-  "03 / Selected work": "03 / 代表研究",
+  "02 / Selected work": "02 / 代表研究",
   "Three research stories showing how material decisions become measurable robotic performance.":
     "材料の選択が測定可能なロボット性能へつながる、3つの研究ストーリーです。",
   "TPU grades": "TPUグレード",
@@ -520,7 +519,6 @@ Object.assign(window.siteTranslations.ar.text, {
   "Maximum speed increase": "زيادة السرعة القصوى",
   "Energy per distance": "الطاقة لكل مسافة",
   "Wrist-mounted tendon drives": "مشغلات أوتار مثبتة على المعصم",
-  "02 / Research system": "02 / منظومة البحث",
   "From printable matter": "من مادة قابلة للطباعة",
   "to capable machines.": "إلى آلات أكثر قدرة.",
   "A design loop that moves from material behavior to adaptable robotic function.":
@@ -547,7 +545,7 @@ Object.assign(window.siteTranslations.ar.text, {
   "Adaptive behavior": "سلوك متكيف",
   "A continuous design loop for capable soft machines.":
     "حلقة تصميم مستمرة لآلات لينة أكثر قدرة.",
-  "03 / Selected work": "03 / أعمال مختارة",
+  "02 / Selected work": "02 / أعمال مختارة",
   "Three research stories showing how material decisions become measurable robotic performance.":
     "ثلاث قصص بحثية توضّح كيف تتحول قرارات المواد إلى أداء روبوتي قابل للقياس.",
   "TPU grades": "درجات TPU",
