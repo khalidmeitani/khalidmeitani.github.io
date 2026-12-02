@@ -855,3 +855,59 @@ Object.assign(window.siteTranslations.ar.attributes, {
     "فيديو للروبوت الزاحف اللين غير المربوط أثناء الحركة",
   "Show crawler locomotion video": "عرض فيديو حركة الروبوت الزاحف",
 });
+
+Object.assign(window.siteTranslations.ja.text, {
+  "Haptics Innovation Challenge": "ハプティクス・イノベーションチャレンジ",
+  "SoftPalp is a pair of soft pads that lets a therapist feel a patient’s calf remotely. Pneumatic artificial muscles on the patient’s leg measure local tissue height and stiffness, and an identical array under the therapist’s fingers renders those maps as virtual springs.":
+    "SoftPalpは、療法士が患者のふくらはぎを遠隔で触診できる一対のソフトパッドです。患者の脚に装着した空気圧人工筋が組織の局所的な高さと硬さを計測し、療法士の指の下にある同一のアレイがそのマップを仮想ばねとして再現します。",
+  "Taxel array": "タクセル配列",
+  "Peak simulated force": "シミュレーション最大力",
+  "Figure 1 of 2: SoftPalp system overview": "図1/2：SoftPalpシステム概要",
+  "The patient pad measures calf tissue with self-sensing pneumatic taxels, and an identical therapist pad renders the stiffness map as virtual springs.":
+    "患者側パッドは自己センシング型の空気圧タクセルでふくらはぎの組織を計測し、同一構造の療法士側パッドが硬さマップを仮想ばねとして再現します。",
+  "SOFA simulation of taxel force, conformal-base pressure, and guided tip-cap stability.":
+    "タクセルの力、曲面追従ベースの圧力、ガイド付き先端キャップの安定性に関するSOFAシミュレーション。",
+  "SoftPalp system overview": "SoftPalpシステム概要",
+  "SOFA simulation results": "SOFAシミュレーション結果",
+  "Patient pad, self-sensing taxel, stiffness map, and therapist pad of SoftPalp.":
+    "SoftPalpの患者側パッド、自己センシング型タクセル、硬さマップ、療法士側パッド。",
+  "Therapists judge muscle stiffness and contracture by touch, which video telerehabilitation cannot transmit. We propose SoftPalp, a pair of soft pads that lets a therapist feel a patient’s calf remotely. On the patient’s leg, a 4×6 array of pneumatic artificial muscles indents the tissue and senses its own travel and force, producing maps of local height and stiffness. On the therapist’s side, an identical array renders these maps as virtual springs under the fingers. We describe the design, the simulations that shaped it, and a plan for bench and user evaluation.":
+    "療法士は筋の硬さや拘縮を触診で判断しますが、映像による遠隔リハビリテーションではこの触覚を伝えられません。本研究では、療法士が患者のふくらはぎを遠隔で触診できる一対のソフトパッド「SoftPalp」を提案します。患者の脚では、4×6配列の空気圧人工筋が組織を押し込み、自身の変位と力を計測して局所的な高さと硬さのマップを生成します。療法士側では、同一のアレイがこれらのマップを指の下の仮想ばねとして再現します。本稿では、設計、設計を導いたシミュレーション、そして実機評価とユーザ評価の計画について述べます。",
+});
+
+Object.assign(window.siteTranslations.ja.attributes, {
+  "SoftPalp tele-physiotherapy publication figures": "SoftPalp遠隔理学療法論文の図",
+  "Key design and simulation facts": "設計とシミュレーションの主な数値",
+  "Show SoftPalp system overview": "SoftPalpシステム概要を表示",
+  "Show SOFA simulation results": "SOFAシミュレーション結果を表示",
+  "Open the SoftPalp system overview at full size": "SoftPalpシステム概要を拡大表示",
+  "Open the SoftPalp simulation results at full size": "SoftPalpシミュレーション結果を拡大表示",
+});
+
+Object.assign(window.siteTranslations.ar.text, {
+  "Haptics Innovation Challenge": "تحدي الابتكار في تقنيات اللمس",
+  "SoftPalp is a pair of soft pads that lets a therapist feel a patient’s calf remotely. Pneumatic artificial muscles on the patient’s leg measure local tissue height and stiffness, and an identical array under the therapist’s fingers renders those maps as virtual springs.":
+    "SoftPalp زوج من الوسائد اللينة يتيح للمعالج أن يتحسس ربلة ساق المريض عن بُعد. تقيس عضلات اصطناعية هوائية على ساق المريض ارتفاع الأنسجة وصلابتها موضعيًا، وتعيد مصفوفة مماثلة تحت أصابع المعالج إنتاج هذه الخرائط على هيئة نوابض افتراضية.",
+  "Taxel array": "مصفوفة الخلايا اللمسية",
+  "Peak simulated force": "أقصى قوة في المحاكاة",
+  "Figure 1 of 2: SoftPalp system overview": "الشكل 1 من 2: نظرة عامة على نظام SoftPalp",
+  "The patient pad measures calf tissue with self-sensing pneumatic taxels, and an identical therapist pad renders the stiffness map as virtual springs.":
+    "تقيس وسادة المريض أنسجة ربلة الساق بخلايا لمسية هوائية ذاتية الاستشعار، وتعيد وسادة مماثلة لدى المعالج إنتاج خريطة الصلابة على هيئة نوابض افتراضية.",
+  "SOFA simulation of taxel force, conformal-base pressure, and guided tip-cap stability.":
+    "محاكاة SOFA لقوة الخلية اللمسية، والضغط مع القاعدة المطابقة لشكل الساق، وثبات غطاء الطرف الموجَّه.",
+  "SoftPalp system overview": "نظرة عامة على نظام SoftPalp",
+  "SOFA simulation results": "نتائج محاكاة SOFA",
+  "Patient pad, self-sensing taxel, stiffness map, and therapist pad of SoftPalp.":
+    "وسادة المريض، والخلية اللمسية ذاتية الاستشعار، وخريطة الصلابة، ووسادة المعالج في نظام SoftPalp.",
+  "Therapists judge muscle stiffness and contracture by touch, which video telerehabilitation cannot transmit. We propose SoftPalp, a pair of soft pads that lets a therapist feel a patient’s calf remotely. On the patient’s leg, a 4×6 array of pneumatic artificial muscles indents the tissue and senses its own travel and force, producing maps of local height and stiffness. On the therapist’s side, an identical array renders these maps as virtual springs under the fingers. We describe the design, the simulations that shaped it, and a plan for bench and user evaluation.":
+    "يقيّم المعالجون صلابة العضلات وتقلّصها باللمس، وهو ما لا يستطيع التأهيل عن بُعد بالفيديو نقله. نقترح SoftPalp، وهو زوج من الوسائد اللينة يتيح للمعالج أن يتحسس ربلة ساق المريض عن بُعد. على ساق المريض، تضغط مصفوفة 4×6 من العضلات الاصطناعية الهوائية على الأنسجة وتستشعر إزاحتها وقوتها ذاتيًا، فتنتج خرائط للارتفاع والصلابة الموضعية. وفي جهة المعالج، تعيد مصفوفة مماثلة إنتاج هذه الخرائط على هيئة نوابض افتراضية تحت الأصابع. نصف التصميم، والمحاكاة التي وجّهته، وخطة للتقييم المخبري وتقييم المستخدمين.",
+});
+
+Object.assign(window.siteTranslations.ar.attributes, {
+  "SoftPalp tele-physiotherapy publication figures": "أشكال بحث SoftPalp للعلاج الطبيعي عن بُعد",
+  "Key design and simulation facts": "أبرز أرقام التصميم والمحاكاة",
+  "Show SoftPalp system overview": "عرض النظرة العامة على نظام SoftPalp",
+  "Show SOFA simulation results": "عرض نتائج محاكاة SOFA",
+  "Open the SoftPalp system overview at full size": "فتح النظرة العامة على نظام SoftPalp بالحجم الكامل",
+  "Open the SoftPalp simulation results at full size": "فتح نتائج محاكاة SoftPalp بالحجم الكامل",
+});
