@@ -75,6 +75,7 @@ window.siteTranslations = {
       "View research highlights": "研究概要を見る",
       "Research snapshot": "研究概要",
       Figures: "図",
+      Figure: "図",
       "Figures & video": "図・動画",
       "Read full abstract": "抄録を読む",
       "Open large figure": "図を拡大表示",
@@ -180,6 +181,56 @@ window.siteTranslations = {
       "Figure 2": "図2",
       "Figure 3": "図3",
       "Video 1": "動画1",
+      "Haptics Innovation Challenge":
+        "ハプティクス・イノベーションチャレンジ",
+      "Five-bar bipedal leg":
+        "5節閉ループ二足脚",
+      "Actuators":
+        "アクチュエータ数",
+      "Age-group leg sizes":
+        "年齢層別の脚サイズ",
+      "Straight-leg singularity":
+        "膝伸展時の特異姿勢",
+      "None":
+        "なし",
+      "Taxel array":
+        "触素アレイ",
+      "Peak simulated force":
+        "最大力（解析値）",
+      "Pressure safety cap":
+        "安全上限圧力",
+      "An adjustable five-bar closed-chain leg lets a bipedal robot stand with a straight knee instead of the usual bent-knee stance. A mode-switching linear–rotary actuator changes the length of one link, so the closed loop keeps its rigidity while still reproducing the motion of a serial two-link leg without singularities.":
+        "長さを調整できる5節閉ループ脚により、二足ロボットは一般的な膝を曲げた姿勢ではなく、膝を伸ばした姿勢で立つことができます。直動・回転切替アクチュエータで1本のリンク長を変えることで、閉ループ機構の剛性を保ちながら、特異姿勢を生じることなく直列2リンク脚と同等の動きを再現します。",
+      "SoftPalp is a pair of soft pads that lets a physiotherapist feel a patient’s calf remotely. On the patient, an array of self-sensing pneumatic artificial muscles presses into the tissue to map local height and stiffness; on the therapist’s side, an identical array renders that map as virtual springs under the fingers.":
+        "SoftPalpは、理学療法士が患者のふくらはぎを遠隔で触診できる一対のソフトパッドです。患者側では自己センシング型の空気圧人工筋アレイが組織を押し込み、局所的な高さと剛性を計測してマップ化します。療法士側では同一構造のアレイがそのマップを指先の仮想ばねとして再現します。",
+      "Adjustable five-bar leg":
+        "長さ調整型5節脚",
+      "Kinematic decoupling":
+        "運動学的分解",
+      "Linear–rotary mode switching":
+        "直動・回転モード切替",
+      "SoftPalp system overview":
+        "SoftPalpシステムの概要",
+      "Proposed adjustable five-bar closed-chain leg, with the mode-switching linear–rotary actuator integrated into the adjustable link.":
+        "長さ調整リンクに直動・回転切替アクチュエータを組み込んだ、提案する5節閉ループ脚。",
+      "The closed chain is decoupled into a two-link and a three-link serial manipulator that share the same end effector.":
+        "閉ループ機構を、同じ先端を共有する2リンクと3リンクの直列マニピュレータに分解した様子。",
+      "Switching between rotary and linear actuation as the leg moves between its resting and walking configurations.":
+        "脚が静止姿勢と歩行姿勢の間を移行する際の、回転駆動と直動駆動の切り替え。",
+      "Patient pad, self-sensing taxel, stiffness map, and therapist pad that renders the map as virtual springs.":
+        "患者側パッド、自己センシング触素、剛性マップ、そしてマップを仮想ばねとして提示する療法士側パッド。",
+      "Adjustable five-bar leg with the mode-switching linear–rotary actuator in the adjustable link.":
+        "長さ調整リンクに直動・回転切替アクチュエータを備えた5節脚。",
+      "Five-bar leg decoupled into two-link and three-link serial chains with D–H frames.":
+        "D–H座標系を付した2リンク・3リンク直列機構への5節脚の分解。",
+      "Rotary-to-linear and linear-to-rotary switching between the resting and walking configurations.":
+        "静止姿勢と歩行姿勢の間における回転→直動、直動→回転の切り替え。",
+      "Patient pad, self-sensing taxel, stiffness map, and therapist pad rendering virtual springs.":
+        "患者側パッド、自己センシング触素、剛性マップ、仮想ばねを提示する療法士側パッド。",
+      "Recent progress in humanoid robots has intensified the demand for bipedal legs that locomote with human-like efficiency. Most bipedal robots, however, adopt a bent-knee stance to preserve controllability and avoid singularities, which forces the knee actuators to continuously bear gravitational and inertial loads and drives up power consumption. This paper presents the design and kinematic analysis of an adjustable five-bar closed-chain leg that achieves a straight-leg stance by the virtue of a closed-loop design. The mechanism couples a biomimetic femur-tibia pair through an adjustable-length cross-link. The mechanism is driven by two actuators: a rotary actuator at the hip and a mode-switching linear-rotary mechanism integrated into the knee link. A design benchmark derived from the femur-to-tibia ratio and the five-bar Grashof criteria sizes the links for any target scale. Kinematic analysis using a decoupled 3+2 link model and the resulting Jacobian shows that the leg reproduces motion of a 2-link serial leg without undergoing singularities. The proposed design is expected to enable bipedal robots stand-straight, i.e., eliminating the need of a bent-knee stance.":
+        "近年のヒューマノイドロボットの進歩により、人間のように効率よく移動できる二足脚への需要が高まっています。しかし多くの二足ロボットは、可制御性を保ち特異姿勢を避けるために膝を曲げた姿勢を採用しており、膝のアクチュエータは重力や慣性による負荷を常に支え続ける必要があるため消費電力が増大します。本論文では、閉ループ構造により膝を伸ばした姿勢を実現する、長さ調整型5節閉ループ脚の設計と運動学解析を示します。本機構は、生体模倣型の大腿・下腿リンク対を長さ調整可能なクロスリンクで連結します。駆動には、股関節の回転アクチュエータと、膝リンクに組み込んだ直動・回転切替機構の2つのアクチュエータを用います。大腿骨と脛骨の長さ比および5節機構のグラスホフ条件から導いた設計基準により、任意のスケールに対してリンク長を決定できます。3+2リンクに分解したモデルとヤコビ行列を用いた運動学解析により、本脚が特異姿勢を生じることなく直列2リンク脚の動きを再現できることを示しました。提案設計により、二足ロボットが膝を伸ばして立つこと、すなわち膝を曲げた姿勢が不要になることが期待されます。",
+      "Therapists judge muscle stiffness and contracture by touch, which video telerehabilitation cannot transmit. We propose SoftPalp, a pair of soft pads that lets a therapist feel a patient’s calf remotely. On the patient’s leg, a 4×6 array of pneumatic artificial muscles indents the tissue and senses its own travel and force, producing maps of local height and stiffness. On the therapist’s side, an identical array renders these maps as virtual springs under the fingers. We describe the design, the simulations that shaped it, and a plan for bench and user evaluation.":
+        "療法士は筋の硬さや拘縮を触診によって判断しますが、ビデオによる遠隔リハビリテーションではこの触覚を伝えることができません。本研究では、療法士が患者のふくらはぎを遠隔で触診できる一対のソフトパッド「SoftPalp」を提案します。患者の脚側では、4×6配列の空気圧人工筋が組織を押し込みながら自身の変位と力を計測し、局所的な高さと剛性のマップを生成します。療法士側では、同一構造のアレイがこれらのマップを指先の仮想ばねとして再現します。本稿では、その設計、設計を導いたシミュレーション、および実機評価とユーザ評価の計画について述べます。",
     },
     attributes: {
       Language: "言語",
@@ -287,6 +338,7 @@ window.siteTranslations = {
       "View research highlights": "عرض ملخص البحث",
       "Research snapshot": "لمحة عن البحث",
       Figures: "الأشكال",
+      Figure: "الشكل",
       "Figures & video": "الأشكال والفيديو",
       "Read full abstract": "قراءة الملخص الكامل",
       "Open large figure": "فتح الشكل بالحجم الكبير",
@@ -392,6 +444,56 @@ window.siteTranslations = {
       "Figure 2": "الشكل 2",
       "Figure 3": "الشكل 3",
       "Video 1": "الفيديو 1",
+      "Haptics Innovation Challenge":
+        "تحدي الابتكار في تقنيات اللمس",
+      "Five-bar bipedal leg":
+        "ساق ثنائية خماسية الوصلات",
+      "Actuators":
+        "عدد المشغلات",
+      "Age-group leg sizes":
+        "أحجام الساق حسب الفئة العمرية",
+      "Straight-leg singularity":
+        "التفرد عند استقامة الساق",
+      "None":
+        "لا يوجد",
+      "Taxel array":
+        "مصفوفة العناصر اللمسية",
+      "Peak simulated force":
+        "أقصى قوة في المحاكاة",
+      "Pressure safety cap":
+        "حد الضغط الآمن",
+      "An adjustable five-bar closed-chain leg lets a bipedal robot stand with a straight knee instead of the usual bent-knee stance. A mode-switching linear–rotary actuator changes the length of one link, so the closed loop keeps its rigidity while still reproducing the motion of a serial two-link leg without singularities.":
+        "تتيح ساق خماسية الوصلات ذات سلسلة مغلقة وقابلة للضبط للروبوت ثنائي الأرجل أن يقف بركبة مستقيمة بدلًا من وضعية الركبة المثنية المعتادة. يغيّر مشغل خطي–دوراني متبدل الأنماط طول إحدى الوصلات، فتحافظ الحلقة المغلقة على صلابتها مع إعادة إنتاج حركة ساق تسلسلية ثنائية الوصلات دون الوقوع في أوضاع تفرد.",
+      "SoftPalp is a pair of soft pads that lets a physiotherapist feel a patient’s calf remotely. On the patient, an array of self-sensing pneumatic artificial muscles presses into the tissue to map local height and stiffness; on the therapist’s side, an identical array renders that map as virtual springs under the fingers.":
+        "SoftPalp زوج من الوسائد اللينة يتيح لأخصائي العلاج الطبيعي أن يتحسس ربلة ساق المريض عن بُعد. على جهة المريض، تضغط مصفوفة من العضلات الاصطناعية الهوائية ذاتية الاستشعار على الأنسجة لرسم خريطة للارتفاع والصلابة الموضعيين، وعلى جهة المعالج تعيد مصفوفة مطابقة عرض هذه الخريطة كنوابض افتراضية تحت الأصابع.",
+      "Adjustable five-bar leg":
+        "ساق خماسية الوصلات قابلة للضبط",
+      "Kinematic decoupling":
+        "الفصل الحركي",
+      "Linear–rotary mode switching":
+        "التبديل بين النمطين الخطي والدوراني",
+      "SoftPalp system overview":
+        "نظرة عامة على نظام SoftPalp",
+      "Proposed adjustable five-bar closed-chain leg, with the mode-switching linear–rotary actuator integrated into the adjustable link.":
+        "الساق المقترحة خماسية الوصلات ذات السلسلة المغلقة، مع دمج المشغل الخطي–الدوراني متبدل الأنماط في الوصلة القابلة للضبط.",
+      "The closed chain is decoupled into a two-link and a three-link serial manipulator that share the same end effector.":
+        "فصل السلسلة المغلقة إلى ذراعين تسلسليين بوصلتين وثلاث وصلات يشتركان في الطرف النهائي نفسه.",
+      "Switching between rotary and linear actuation as the leg moves between its resting and walking configurations.":
+        "التبديل بين التشغيل الدوراني والخطي أثناء انتقال الساق بين وضعيتي السكون والمشي.",
+      "Patient pad, self-sensing taxel, stiffness map, and therapist pad that renders the map as virtual springs.":
+        "وسادة المريض، والعنصر اللمسي ذاتي الاستشعار، وخريطة الصلابة، ووسادة المعالج التي تعرض الخريطة كنوابض افتراضية.",
+      "Adjustable five-bar leg with the mode-switching linear–rotary actuator in the adjustable link.":
+        "ساق خماسية الوصلات قابلة للضبط مع المشغل الخطي–الدوراني في الوصلة القابلة للضبط.",
+      "Five-bar leg decoupled into two-link and three-link serial chains with D–H frames.":
+        "فصل الساق خماسية الوصلات إلى سلسلتين تسلسليتين بوصلتين وثلاث وصلات مع أطر D–H.",
+      "Rotary-to-linear and linear-to-rotary switching between the resting and walking configurations.":
+        "التبديل من الدوراني إلى الخطي ومن الخطي إلى الدوراني بين وضعيتي السكون والمشي.",
+      "Patient pad, self-sensing taxel, stiffness map, and therapist pad rendering virtual springs.":
+        "وسادة المريض، والعنصر اللمسي ذاتي الاستشعار، وخريطة الصلابة، ووسادة المعالج التي تعرض نوابض افتراضية.",
+      "Recent progress in humanoid robots has intensified the demand for bipedal legs that locomote with human-like efficiency. Most bipedal robots, however, adopt a bent-knee stance to preserve controllability and avoid singularities, which forces the knee actuators to continuously bear gravitational and inertial loads and drives up power consumption. This paper presents the design and kinematic analysis of an adjustable five-bar closed-chain leg that achieves a straight-leg stance by the virtue of a closed-loop design. The mechanism couples a biomimetic femur-tibia pair through an adjustable-length cross-link. The mechanism is driven by two actuators: a rotary actuator at the hip and a mode-switching linear-rotary mechanism integrated into the knee link. A design benchmark derived from the femur-to-tibia ratio and the five-bar Grashof criteria sizes the links for any target scale. Kinematic analysis using a decoupled 3+2 link model and the resulting Jacobian shows that the leg reproduces motion of a 2-link serial leg without undergoing singularities. The proposed design is expected to enable bipedal robots stand-straight, i.e., eliminating the need of a bent-knee stance.":
+        "أدى التقدم الأخير في الروبوتات البشرية إلى زيادة الطلب على أرجل ثنائية تتحرك بكفاءة شبيهة بالإنسان. غير أن معظم الروبوتات ثنائية الأرجل تعتمد وضعية الركبة المثنية للحفاظ على قابلية التحكم وتجنب أوضاع التفرد، مما يجبر مشغلات الركبة على تحمل أحمال الجاذبية والقصور الذاتي باستمرار ويرفع استهلاك الطاقة. تقدم هذه الورقة تصميم وتحليلًا حركيًا لساق خماسية الوصلات ذات سلسلة مغلقة وقابلة للضبط تحقق وضعية الساق المستقيمة بفضل تصميمها ذي الحلقة المغلقة. يربط الآلية زوجًا من وصلتي الفخذ والساق المحاكيتين للطبيعة عبر وصلة عرضية قابلة لتغيير الطول. وتُدار الآلية بمشغلين: مشغل دوراني عند الورك، وآلية خطية–دورانية متبدلة الأنماط مدمجة في وصلة الركبة. ويحدد معيار تصميمي مشتق من نسبة عظم الفخذ إلى الظنبوب ومعايير غراسهوف للآليات خماسية الوصلات أطوال الوصلات لأي مقياس مستهدف. ويُظهر التحليل الحركي باستخدام نموذج مفصول من 3+2 وصلات ومصفوفة جاكوبي الناتجة أن الساق تعيد إنتاج حركة ساق تسلسلية ثنائية الوصلات دون الوقوع في أوضاع تفرد. ومن المتوقع أن يمكّن التصميم المقترح الروبوتات ثنائية الأرجل من الوقوف باستقامة، أي الاستغناء عن وضعية الركبة المثنية.",
+      "Therapists judge muscle stiffness and contracture by touch, which video telerehabilitation cannot transmit. We propose SoftPalp, a pair of soft pads that lets a therapist feel a patient’s calf remotely. On the patient’s leg, a 4×6 array of pneumatic artificial muscles indents the tissue and senses its own travel and force, producing maps of local height and stiffness. On the therapist’s side, an identical array renders these maps as virtual springs under the fingers. We describe the design, the simulations that shaped it, and a plan for bench and user evaluation.":
+        "يحكم المعالجون على صلابة العضلات وتقلصها عبر اللمس، وهو ما لا يمكن نقله في إعادة التأهيل عن بُعد بالفيديو. نقترح SoftPalp، وهو زوج من الوسائد اللينة يتيح للمعالج أن يتحسس ربلة ساق المريض عن بُعد. على ساق المريض، تضغط مصفوفة 4×6 من العضلات الاصطناعية الهوائية على الأنسجة وتستشعر إزاحتها وقوتها الذاتيتين، فتنتج خرائط للارتفاع والصلابة الموضعيين. وعلى جهة المعالج، تعيد مصفوفة مطابقة عرض هذه الخرائط كنوابض افتراضية تحت الأصابع. نصف التصميم، والمحاكاة التي شكّلته، وخطة للتقييم المخبري وتقييم المستخدمين.",
     },
     attributes: {
       Language: "اللغة",
@@ -854,60 +956,4 @@ Object.assign(window.siteTranslations.ar.attributes, {
   "Video of the untethered soft crawler during locomotion":
     "فيديو للروبوت الزاحف اللين غير المربوط أثناء الحركة",
   "Show crawler locomotion video": "عرض فيديو حركة الروبوت الزاحف",
-});
-
-Object.assign(window.siteTranslations.ja.text, {
-  "Haptics Innovation Challenge": "ハプティクス・イノベーションチャレンジ",
-  "SoftPalp is a pair of soft pads that lets a therapist feel a patient’s calf remotely. Pneumatic artificial muscles on the patient’s leg measure local tissue height and stiffness, and an identical array under the therapist’s fingers renders those maps as virtual springs.":
-    "SoftPalpは、療法士が患者のふくらはぎを遠隔で触診できる一対のソフトパッドです。患者の脚に装着した空気圧人工筋が組織の局所的な高さと硬さを計測し、療法士の指の下にある同一のアレイがそのマップを仮想ばねとして再現します。",
-  "Taxel array": "タクセル配列",
-  "Peak simulated force": "シミュレーション最大力",
-  "Figure 1 of 2: SoftPalp system overview": "図1/2：SoftPalpシステム概要",
-  "The patient pad measures calf tissue with self-sensing pneumatic taxels, and an identical therapist pad renders the stiffness map as virtual springs.":
-    "患者側パッドは自己センシング型の空気圧タクセルでふくらはぎの組織を計測し、同一構造の療法士側パッドが硬さマップを仮想ばねとして再現します。",
-  "SOFA simulation of taxel force, conformal-base pressure, and guided tip-cap stability.":
-    "タクセルの力、曲面追従ベースの圧力、ガイド付き先端キャップの安定性に関するSOFAシミュレーション。",
-  "SoftPalp system overview": "SoftPalpシステム概要",
-  "SOFA simulation results": "SOFAシミュレーション結果",
-  "Patient pad, self-sensing taxel, stiffness map, and therapist pad of SoftPalp.":
-    "SoftPalpの患者側パッド、自己センシング型タクセル、硬さマップ、療法士側パッド。",
-  "Therapists judge muscle stiffness and contracture by touch, which video telerehabilitation cannot transmit. We propose SoftPalp, a pair of soft pads that lets a therapist feel a patient’s calf remotely. On the patient’s leg, a 4×6 array of pneumatic artificial muscles indents the tissue and senses its own travel and force, producing maps of local height and stiffness. On the therapist’s side, an identical array renders these maps as virtual springs under the fingers. We describe the design, the simulations that shaped it, and a plan for bench and user evaluation.":
-    "療法士は筋の硬さや拘縮を触診で判断しますが、映像による遠隔リハビリテーションではこの触覚を伝えられません。本研究では、療法士が患者のふくらはぎを遠隔で触診できる一対のソフトパッド「SoftPalp」を提案します。患者の脚では、4×6配列の空気圧人工筋が組織を押し込み、自身の変位と力を計測して局所的な高さと硬さのマップを生成します。療法士側では、同一のアレイがこれらのマップを指の下の仮想ばねとして再現します。本稿では、設計、設計を導いたシミュレーション、そして実機評価とユーザ評価の計画について述べます。",
-});
-
-Object.assign(window.siteTranslations.ja.attributes, {
-  "SoftPalp tele-physiotherapy publication figures": "SoftPalp遠隔理学療法論文の図",
-  "Key design and simulation facts": "設計とシミュレーションの主な数値",
-  "Show SoftPalp system overview": "SoftPalpシステム概要を表示",
-  "Show SOFA simulation results": "SOFAシミュレーション結果を表示",
-  "Open the SoftPalp system overview at full size": "SoftPalpシステム概要を拡大表示",
-  "Open the SoftPalp simulation results at full size": "SoftPalpシミュレーション結果を拡大表示",
-});
-
-Object.assign(window.siteTranslations.ar.text, {
-  "Haptics Innovation Challenge": "تحدي الابتكار في تقنيات اللمس",
-  "SoftPalp is a pair of soft pads that lets a therapist feel a patient’s calf remotely. Pneumatic artificial muscles on the patient’s leg measure local tissue height and stiffness, and an identical array under the therapist’s fingers renders those maps as virtual springs.":
-    "SoftPalp زوج من الوسائد اللينة يتيح للمعالج أن يتحسس ربلة ساق المريض عن بُعد. تقيس عضلات اصطناعية هوائية على ساق المريض ارتفاع الأنسجة وصلابتها موضعيًا، وتعيد مصفوفة مماثلة تحت أصابع المعالج إنتاج هذه الخرائط على هيئة نوابض افتراضية.",
-  "Taxel array": "مصفوفة الخلايا اللمسية",
-  "Peak simulated force": "أقصى قوة في المحاكاة",
-  "Figure 1 of 2: SoftPalp system overview": "الشكل 1 من 2: نظرة عامة على نظام SoftPalp",
-  "The patient pad measures calf tissue with self-sensing pneumatic taxels, and an identical therapist pad renders the stiffness map as virtual springs.":
-    "تقيس وسادة المريض أنسجة ربلة الساق بخلايا لمسية هوائية ذاتية الاستشعار، وتعيد وسادة مماثلة لدى المعالج إنتاج خريطة الصلابة على هيئة نوابض افتراضية.",
-  "SOFA simulation of taxel force, conformal-base pressure, and guided tip-cap stability.":
-    "محاكاة SOFA لقوة الخلية اللمسية، والضغط مع القاعدة المطابقة لشكل الساق، وثبات غطاء الطرف الموجَّه.",
-  "SoftPalp system overview": "نظرة عامة على نظام SoftPalp",
-  "SOFA simulation results": "نتائج محاكاة SOFA",
-  "Patient pad, self-sensing taxel, stiffness map, and therapist pad of SoftPalp.":
-    "وسادة المريض، والخلية اللمسية ذاتية الاستشعار، وخريطة الصلابة، ووسادة المعالج في نظام SoftPalp.",
-  "Therapists judge muscle stiffness and contracture by touch, which video telerehabilitation cannot transmit. We propose SoftPalp, a pair of soft pads that lets a therapist feel a patient’s calf remotely. On the patient’s leg, a 4×6 array of pneumatic artificial muscles indents the tissue and senses its own travel and force, producing maps of local height and stiffness. On the therapist’s side, an identical array renders these maps as virtual springs under the fingers. We describe the design, the simulations that shaped it, and a plan for bench and user evaluation.":
-    "يقيّم المعالجون صلابة العضلات وتقلّصها باللمس، وهو ما لا يستطيع التأهيل عن بُعد بالفيديو نقله. نقترح SoftPalp، وهو زوج من الوسائد اللينة يتيح للمعالج أن يتحسس ربلة ساق المريض عن بُعد. على ساق المريض، تضغط مصفوفة 4×6 من العضلات الاصطناعية الهوائية على الأنسجة وتستشعر إزاحتها وقوتها ذاتيًا، فتنتج خرائط للارتفاع والصلابة الموضعية. وفي جهة المعالج، تعيد مصفوفة مماثلة إنتاج هذه الخرائط على هيئة نوابض افتراضية تحت الأصابع. نصف التصميم، والمحاكاة التي وجّهته، وخطة للتقييم المخبري وتقييم المستخدمين.",
-});
-
-Object.assign(window.siteTranslations.ar.attributes, {
-  "SoftPalp tele-physiotherapy publication figures": "أشكال بحث SoftPalp للعلاج الطبيعي عن بُعد",
-  "Key design and simulation facts": "أبرز أرقام التصميم والمحاكاة",
-  "Show SoftPalp system overview": "عرض النظرة العامة على نظام SoftPalp",
-  "Show SOFA simulation results": "عرض نتائج محاكاة SOFA",
-  "Open the SoftPalp system overview at full size": "فتح النظرة العامة على نظام SoftPalp بالحجم الكامل",
-  "Open the SoftPalp simulation results at full size": "فتح نتائج محاكاة SoftPalp بالحجم الكامل",
 });
